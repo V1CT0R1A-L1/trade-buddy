@@ -1,0 +1,2 @@
+date,permno,side,shares,price,amount,st_gain,lt_gain,reason,ticker
+2023-01-03,0,buy,37,264.48,9785.76,0.0,0.0,initial_buy,QQQ

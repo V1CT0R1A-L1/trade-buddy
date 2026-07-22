@@ -1,0 +1,2 @@
+date,permno,side,shares,price,amount,st_gain,lt_gain,reason,ticker
+2005-01-03,0,buy,253,39.5,9993.5,0.0,0.0,initial_buy,QQQ

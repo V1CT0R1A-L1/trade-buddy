@@ -1,0 +1,8 @@
+yfinance
+pandas
+numpy
+pydantic
+pyyaml
+click
+matplotlib
+pyarrow
